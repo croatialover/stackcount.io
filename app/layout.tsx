@@ -38,7 +38,7 @@ export const metadata: Metadata = {
     template: "%s | stackCount",
   },
   description:
-    "Full-stack portfolio project with OpenAI GPT integration. Track income, expenses, profit, and get AI-generated financial insights. Built by croatialover.",
+    "Full-stack portfolio project with OpenAI GPT integration. Track income, expenses, profit, and get AI-generated financial insights.",
   applicationName: "stackCount",
   keywords: [
     "AI finance app",
@@ -50,8 +50,8 @@ export const metadata: Metadata = {
     "financial insights API",
     "bookkeeping app",
   ],
-  authors: [{ name: "croatialover" }],
-  creator: "croatialover",
+  authors: [{ name: "stackCount" }],
+  creator: "stackCount",
   publisher: "stackCount",
   alternates: { canonical: absoluteUrl("/") },
   openGraph: {
@@ -109,9 +109,9 @@ export default function RootLayout({
         "@type": "Person",
         "@id": "#creator",
         name: "croatialover",
-        url: absoluteUrl("/about"),
+        url: "https://github.com/croatialover",
         description:
-          "Full-stack developer who built stackCount as a portfolio project, including his first production OpenAI GPT API integration.",
+          "Full-stack developer who built stackCount as a portfolio project, including a production OpenAI GPT API integration.",
       },
     ],
   };

@@ -37,7 +37,7 @@ export default function AboutSection({
   title = "My first AI API — and the app I built around it",
   subtitle = "stackCount · full-stack · OpenAI GPT integrated",
   description =
-    "I'm croatialover, a developer. stackCount started as a portfolio project to prove I could ship a real full-stack app — and connecting my first AI API was the hardest part. Getting the OpenAI GPT integration working took real trial and error: API keys, prompt design, structured JSON output, caching responses, and handling failures gracefully. I stuck with it, figured it out, and now the Analyze feature sends 90 days of transaction data to GPT and returns actionable financial insights. That experience is exactly why this project belongs on my resume.",
+    "stackCount started as a portfolio project: a real full-stack app with auth, payments and a database. The hardest part was the OpenAI integration — prompt design, structured JSON output, caching responses and handling failures gracefully. Now the Analyze feature sends 90 days of transaction data to GPT and returns actionable financial insights.",
   bullets = [
     {
       title: "OpenAI GPT API integration",
@@ -65,7 +65,6 @@ export default function AboutSection({
   ],
   ctas = [
     { label: "Try it free", href: "/register", variant: "default" },
-    { label: "View my portfolio", href: "https://github.com/croatialover", variant: "outline" },
   ],
   imageSrc = "/hero-about.png",
   imageAlt = "stackCount dashboard showing profit analytics and AI insights",

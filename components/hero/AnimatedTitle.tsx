@@ -8,7 +8,6 @@ const roles = [
   "Full-stack Next.js app_",
   "Portfolio project_",
   "Profit & expense analytics_",
-  "Built by croatialover_",
 ];
 
 export default function AnimatedTitle() {

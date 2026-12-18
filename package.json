@@ -1,7 +1,7 @@
 {
   "name": "stackcount.io",
   "version": "0.1.0",
-  "description": "Full-stack finance app with OpenAI GPT integration — portfolio project by croatialover",
+  "description": "Full-stack finance app with OpenAI GPT integration",
   "private": true,
   "scripts": {
     "dev": "next dev --turbopack",

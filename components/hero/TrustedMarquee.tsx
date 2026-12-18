@@ -13,7 +13,7 @@ const TRUSTED_STATEMENTS = [
   { text: "OpenAI GPT API integrated", icon: FaCalculator },
   { text: "Full-stack Next.js 15 + React 19", icon: FaGlobe },
   { text: "Income, expense & profit tracking", icon: FaBalanceScale },
-  { text: "Built by croatialover — portfolio project", icon: FaUserTie },
+  { text: "Portfolio project — built end to end", icon: FaUserTie },
   { text: "Google OAuth & secure authentication", icon: FaBriefcase },
   { text: "Multi-company workspaces", icon: FaRegBuilding },
 ]

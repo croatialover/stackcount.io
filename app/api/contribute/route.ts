@@ -4,6 +4,12 @@ import { Resend } from "resend"
 const resend = new Resend(process.env.RESEND_API_KEY)
 
 export async function POST(req: Request) {
+  const to = process.env.CONTACT_EMAIL
+  if (!to) {
+    console.error("CONTACT_EMAIL is not set")
+    return NextResponse.json({ error: "Server error." }, { status: 500 })
+  }
+
   try {
     const form = await req.formData()
 
@@ -28,7 +34,7 @@ export async function POST(req: Request) {
     // Send email
     await resend.emails.send({
       from: "Feedback <onboarding@resend.dev>", // you can change domain later
-      to: "contact@example.com",
+      to,
       subject: `New ${kind} submission: ${title}`,
       html,
     })
